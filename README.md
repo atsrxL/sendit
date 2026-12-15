@@ -1,6 +1,6 @@
 # SendIt
 
-<img src="altstore/icon.png" width="96" align="right" alt="SendIt icon">
+<img src="App/Assets.xcassets/AppIcon.appiconset/icon.png" width="96" align="right" alt="SendIt icon">
 
 SendIt is an iOS / iPadOS share extension that sends files straight to your NAS: in any app, tap **Share → 发送到 NAS**, then pick a folder.
 
@@ -13,10 +13,10 @@ SendIt is an iOS / iPadOS share extension that sends files straight to your NAS:
 
 ## Install
 
-### AltStore / SideStore source
+### AltStore / SideStore / Feather source (unified)
 
 ```
-https://raw.githubusercontent.com/atsrxl/sendit/main/altstore/source.json
+https://raw.githubusercontent.com/atsrxL/alt-repo/main/source.json
 ```
 
 ### Sign it yourself
@@ -50,7 +50,7 @@ brew install xcodegen
 scripts/build_ipa.sh        # → dist/SendIt.ipa
 ```
 
-Publishing a GitHub Release triggers [`.github/workflows/release.yml`](.github/workflows/release.yml), which builds the IPA, uploads it to the Release and updates `altstore/source.json`.
+Publishing a GitHub Release triggers [`.github/workflows/release.yml`](.github/workflows/release.yml), which builds the IPA and uploads it to the Release. The unified AltStore source is maintained in [`atsrxL/alt-repo`](https://github.com/atsrxL/alt-repo).
 
 ## Project layout
 
@@ -58,8 +58,7 @@ Publishing a GitHub Release triggers [`.github/workflows/release.yml`](.github/w
 App/             Main app: server and folder settings, upload from Files
 ShareExtension/  Share extension entry point and share-item parsing
 Shared/          Models, config storage (App Group), WebDAV/SMB clients, upload UI
-altstore/        AltStore source and icon
-scripts/         IPA packaging, AltStore source updater
+scripts/         IPA packaging
 ```
 
 ## Notes
